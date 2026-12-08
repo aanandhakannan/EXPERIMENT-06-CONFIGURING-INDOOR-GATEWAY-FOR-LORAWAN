@@ -119,6 +119,7 @@ The frequency band is allocated now. Now we need to get the Gateway ID. To get t
 
 
 ## OUTPUT 
+<img width="1600" height="706" alt="WhatsApp Image 2026-12-05 at 09 04 04" src="https://github.com/user-attachments/assets/b97a4ebd-83f7-4193-bebd-489d459a55ff" />
 
 
 
